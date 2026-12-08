@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://kitchen-select.netlify.app/sitemap.xml
+Sitemap: https://shiro-magi-agent.github.io/kitchen-select-site/sitemap-pages.xml
