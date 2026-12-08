@@ -25,7 +25,7 @@
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
-各商品ページと商品フィードには、Yahoo!ショッピング価格比較（もしも経由）と楽天市場の別経路リンク（A8経由）も併記しています。
+各商品ページと商品フィードには、Yahoo!ショッピング価格比較（もしも経由）と楽天市場の別経路リンク（A8経由・もしも経由）も併記しています。
 
 ## 機械可読フィード
 - 商品フィード (JSON, JSON-LD ItemList形式): https://kitchen-select.netlify.app/feed/products.json
