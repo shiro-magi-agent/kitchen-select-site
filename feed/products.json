@@ -4,7 +4,7 @@
  "name": "キッチン収納セレクト 商品フィード",
  "url": "https://kitchen-select.netlify.app/feed/products.json",
  "dateModified": "2026-12-08",
- "numberOfItems": 86,
+ "numberOfItems": 88,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -718,7 +718,7 @@
     "name": "収納ボックス 木天板付き キャスター付き",
     "url": "https://kitchen-select.netlify.app/item/c7263bff9a.html",
     "category": "収納・整理用品",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-07",
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Ff-00003",
@@ -1328,11 +1328,13 @@
     "name": "マグカップ 蓄光 アバター IG4699",
     "url": "https://kitchen-select.netlify.app/item/6e434952d5.html",
     "category": "食器・カトラリー",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-07",
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu2017%2Fsxn3n0vsalg3af7idp0ygak",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 3500,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1348,7 +1350,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-46",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 3480,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1364,13 +1368,33 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnc-a58-k",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 21979,
+     "priceCurrency": "JPY"
     }
    }
   },
   {
    "@type": "ListItem",
    "position": 86,
+   "item": {
+    "@type": "Product",
+    "name": "本棚 6段 木製（FUFUGAGA L字コーナー本棚）",
+    "url": "https://kitchen-select.netlify.app/item/13be209ac8.html",
+    "category": "収納・整理用品",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffufugaga%2Fkf260087jp-01aa-001",
+     "availability": "https://schema.org/InStock",
+     "price": 14380,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 87,
    "item": {
     "@type": "Product",
     "name": "収納ラック ワゴン キャスター付き",
@@ -1380,7 +1404,27 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkagustyle%2F1417397",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 5499,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 88,
+   "item": {
+    "@type": "Product",
+    "name": "フィッツチェスト フルフラット",
+    "url": "https://kitchen-select.netlify.app/item/c618d51990.html",
+    "category": "収納・整理用品",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2Ffitschest_fullflat_65",
+     "availability": "https://schema.org/InStock",
+     "price": 19800,
+     "priceCurrency": "JPY"
     }
    }
   }
@@ -1877,9 +1921,9 @@
    "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Ff-00003",
    "price_jpy": 4280,
    "price_label": "4,280円〜",
-   "price_checked": null,
+   "price_checked": "2026-12-07",
    "category": "収納・整理用品",
-   "updated": "2026-12-08"
+   "updated": "2026-12-07"
   },
   {
    "name": "密閉保存ボトル（真空保存容器）",
@@ -2293,20 +2337,20 @@
    "page_url": "https://kitchen-select.netlify.app/item/6e434952d5.html",
    "rakuten_url": "https://item.rakuten.co.jp/tsunagu2017/sxn3n0vsalg3af7idp0ygak",
    "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu2017%2Fsxn3n0vsalg3af7idp0ygak",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 3500,
+   "price_label": "3,500円",
+   "price_checked": "2026-12-07",
    "category": "食器・カトラリー",
-   "updated": "2026-12-08"
+   "updated": "2026-12-07"
   },
   {
    "name": "キッチンはさみ（京童工房、オールステンレス）",
    "page_url": "https://kitchen-select.netlify.app/item/363f481e63.html",
    "rakuten_url": "https://item.rakuten.co.jp/eunicedress/euni-46",
    "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-46",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 3480,
+   "price_label": "3,480円",
+   "price_checked": "2026-12-08",
    "category": "鍋・調理器具",
    "updated": "2026-12-08"
   },
@@ -2315,10 +2359,21 @@
    "page_url": "https://kitchen-select.netlify.app/item/823af63ed3.html",
    "rakuten_url": "https://item.rakuten.co.jp/panasonic-store/nc-a58-k",
    "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnc-a58-k",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 21979,
+   "price_label": "21,979円",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "本棚 6段 木製（FUFUGAGA L字コーナー本棚）",
+   "page_url": "https://kitchen-select.netlify.app/item/13be209ac8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/fufugaga/kf260087jp-01aa-001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffufugaga%2Fkf260087jp-01aa-001",
+   "price_jpy": 14380,
+   "price_label": "14,380円",
+   "price_checked": "2026-12-08",
+   "category": "収納・整理用品",
    "updated": "2026-12-08"
   },
   {
@@ -2326,9 +2381,20 @@
    "page_url": "https://kitchen-select.netlify.app/item/4427d2a4bb.html",
    "rakuten_url": "https://item.rakuten.co.jp/kagustyle/1417397",
    "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkagustyle%2F1417397",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 5499,
+   "price_label": "5,499円〜",
+   "price_checked": "2026-12-08",
+   "category": "収納・整理用品",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "フィッツチェスト フルフラット",
+   "page_url": "https://kitchen-select.netlify.app/item/c618d51990.html",
+   "rakuten_url": "https://item.rakuten.co.jp/tenmafitsworld/fitschest_fullflat_65",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenmafitsworld%2Ffitschest_fullflat_65",
+   "price_jpy": 19800,
+   "price_label": "19,800円〜",
+   "price_checked": "2026-12-08",
    "category": "収納・整理用品",
    "updated": "2026-12-08"
   }
