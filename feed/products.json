@@ -34,7 +34,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvesync%2Fkaapafcsnjp0106y",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 19980,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -50,7 +52,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2F100001541",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 19800,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -130,7 +134,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F1702868",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 12100,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -226,7 +232,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F20149424",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 19800,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -514,7 +522,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F7760743%2F%3FvariantId%3D2150",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 9900,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1452,9 +1462,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fvesync%252Fkaapafcsnjp0106y",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DCOSORI%2520DC%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E6%2590%25AD%25E8%25BC%2589%25E3%2583%258E%25E3%2583%25B3%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25BC%25206L",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fvesync%2Fkaapafcsnjp0106y",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 19980,
+   "price_label": "19,980円〜",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
    "updated": "2026-12-08"
   },
@@ -1466,9 +1476,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fimportshopaqua%252F100001541",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25AB%25E3%2583%2588%2520%25E8%2587%25AA%25E5%258B%2595%25E8%25AA%25BF%25E7%2590%2586%25E3%2583%259D%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%25B8%2520RSY-3",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2F100001541",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 19800,
+   "price_label": "19,800円",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
    "updated": "2026-12-08"
   },
@@ -1536,9 +1546,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbruno-official%252F1702868",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DBRUNO%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2591%25E3%2582%25AF%25E3%2583%2588%25E3%2583%259B%25E3%2583%2583%25E3%2583%2588%25E3%2583%2597%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%2588%2520BOE021",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F1702868",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 12100,
+   "price_label": "12,100円（送料無料）",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
    "updated": "2026-12-08"
   },
@@ -1620,9 +1630,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fplywood%252F20149424",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25AB%25E3%2583%2588%2520%25E8%2587%25AA%25E5%258B%2595%25E8%25AA%25BF%25E7%2590%2586%25E3%2583%259D%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%25B8%2520RSY-3",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F20149424",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 19800,
+   "price_label": "19,800円",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
    "updated": "2026-12-08"
   },
@@ -1872,9 +1882,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbruno-official%252F7760743%252F%253FvariantId%253D2150",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DBRUNO%2520%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25B3%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2587%25E3%2582%25A4%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%2520BOE158",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F7760743%2F",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 9900,
+   "price_label": "9,900円",
+   "price_checked": "2026-12-08",
    "category": "調理家電",
    "updated": "2026-12-08"
   },
