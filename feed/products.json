@@ -410,7 +410,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbankoshop%2Fkikka-09",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 7980,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1784,9 +1786,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbankoshop%252Fkikka-09",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E8%258F%258A%25E8%258A%25B1%2520%25E9%258A%2580%25E5%25B3%25AF%2520%25E5%259C%259F%25E9%258D%258B%25209%25E5%258F%25B7",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbankoshop%2Fkikka-09",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 7980,
+   "price_label": "7,980円〜（送料無料）",
+   "price_checked": "2026-12-08",
    "category": "鍋・調理器具",
    "updated": "2026-12-08"
   },
