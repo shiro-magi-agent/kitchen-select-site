@@ -7,8 +7,8 @@
 - 最終更新: 2026-12-09
 
 ## カテゴリ別ページ
-- [調理家電](https://kitchen-select.netlify.app/category/appliance.html)（23件）
-- [鍋・調理器具](https://kitchen-select.netlify.app/category/cookware.html)（41件）
+- [調理家電](https://kitchen-select.netlify.app/category/appliance.html)（20件）
+- [鍋・調理器具](https://kitchen-select.netlify.app/category/cookware.html)（44件）
 - [食器・カトラリー](https://kitchen-select.netlify.app/category/tableware.html)（6件）
 - [保存容器・弁当・水筒](https://kitchen-select.netlify.app/category/foodstorage.html)（6件）
 - [収納・整理用品](https://kitchen-select.netlify.app/category/storage.html)（30件）
