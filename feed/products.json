@@ -325,7 +325,9 @@
     "dateModified": "2026-12-09",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsukukan%2Fe949"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsukukan%2Fe949",
+     "price": 2990,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -2122,18 +2124,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fseikatsukukan%252Fe949",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3Diwaki%2520%25E3%2583%2591%25E3%2583%2583%25E3%2582%25AF%2526%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25B8%25204%25E7%2582%25B9%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsukukan%2Fe949",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
-   "shipping_jpy": null,
-   "shipping_note": null,
-   "total_price_jpy": null,
+   "price_jpy": 2990,
+   "price_label": "2,990円（送料無料）",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": 0,
+   "shipping_note": "送料無料",
+   "total_price_jpy": 2990,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "iwaki パック&レンジ 4点セット（生活空間／seikatsukukan）。いちらんデータベースの楽天市場調査（2026-11-28時点）で生活空間の表示価格2,990円・送料無料を確認し、2026-12-09に検索経由で照合。セット内容200ml×2・500ml・1.2Lも同調査で確認",
+    "checked_at": "2026-12-09"
    },
+   "missing_reason": null,
    "category": "保存容器・弁当・水筒",
    "updated": "2026-12-09"
   },

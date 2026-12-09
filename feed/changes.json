@@ -1,4 +1,16 @@
 {
  "generated_at": "2026-12-09",
- "changes": []
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/seikatsukukan/e949",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2990,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "iwaki パック&レンジ 4点セット（生活空間／seikatsukukan）。いちらんデータベースの楽天市場調査（2026-11-28時点）で生活空間の表示価格2,990円・送料無料を確認し、2026-12-09に検索経由で照合。セット内容200ml×2・500ml・1.2Lも同調査で確認",
+    "checked_at": "2026-12-09"
+   }
+  }
+ ]
 }
