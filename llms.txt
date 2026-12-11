@@ -3,12 +3,12 @@
 > 楽天市場のキッチン・調理用品と収納・インテリア用品を、一人暮らし・時短調理・狭いキッチン・新生活のシーン別に比較・ランキングで紹介する特化ガイドです。
 
 - サイトURL: https://kitchen-select.netlify.app/index.html
-- 商品数: 122件
-- 最終更新: 2026-12-10
+- 商品数: 116件
+- 最終更新: 2026-12-11
 
 ## カテゴリ別ページ
 - [調理家電](https://kitchen-select.netlify.app/category/appliance.html)（23件）
-- [鍋・調理器具](https://kitchen-select.netlify.app/category/cookware.html)（55件）
+- [鍋・調理器具](https://kitchen-select.netlify.app/category/cookware.html)（49件）
 - [食器・カトラリー](https://kitchen-select.netlify.app/category/tableware.html)（7件）
 - [保存容器・弁当・水筒](https://kitchen-select.netlify.app/category/foodstorage.html)（7件）
 - [収納・整理用品](https://kitchen-select.netlify.app/category/storage.html)（30件）
