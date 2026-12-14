@@ -4,7 +4,7 @@
 
 - サイトURL: https://kitchen-select.netlify.app/index.html
 - 商品数: 107件
-- 最終更新: 2026-12-13
+- 最終更新: 2026-12-14
 
 ## カテゴリ別ページ
 - [調理家電](https://kitchen-select.netlify.app/category/appliance.html)（25件）
