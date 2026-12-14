@@ -1,4 +1,38 @@
 {
  "generated_at": "2026-12-14",
- "changes": []
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/kai/000ab5156/?variantId=000ab5156",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4950,
+   "checked_at": "2026-12-14",
+   "evidence": {
+    "source": "貝印 関孫六 匠創 三徳包丁165mm AB5156。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-14"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/idea-happy-life/10007467",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2980,
+   "checked_at": "2026-12-14",
+   "evidence": {
+    "source": "ナガオ 燕三条 三徳包丁 刃渡り16.5cm。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-14"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/cranes/0740005",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3200,
+   "checked_at": "2026-12-14",
+   "evidence": {
+    "source": "ヴェルダンS 三徳包丁165mm。楽天市場対象商品ページのライブ表示で価格を確認。配送欄に送料無料と3,980円以上で送料無料の両表示があり、送料込み総額は断定しない",
+    "checked_at": "2026-12-14"
+   }
+  }
+ ]
 }
