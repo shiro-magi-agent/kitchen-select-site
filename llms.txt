@@ -4,7 +4,7 @@
 
 - サイトURL: https://kitchen-select.netlify.app/index.html
 - 商品数: 107件
-- 最終更新: 2026-12-14
+- 最終更新: 2026-12-15
 
 ## カテゴリ別ページ
 - [調理家電](https://kitchen-select.netlify.app/category/appliance.html)（25件）
@@ -26,6 +26,7 @@
 - [保存容器 おすすめ比較｜ガラス・真空・弁当箱の選び方](https://kitchen-select.netlify.app/guide/foodstorage.html)
 - [フライパン おすすめ比較｜サイズ・対応熱源・深型で選ぶ](https://kitchen-select.netlify.app/guide/frying-pan.html)
 - [電気ケトル おすすめ比較｜容量・温度調節・省スチームで選ぶ](https://kitchen-select.netlify.app/guide/electric-kettle.html)
+- [三徳包丁 おすすめ比較｜刃渡り・セット・送料で選ぶ](https://kitchen-select.netlify.app/guide/knife.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
