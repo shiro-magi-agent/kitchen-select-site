@@ -594,7 +594,9 @@
     "dateModified": "2026-12-16",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplantz%2F750-i-581"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplantz%2F750-i-581",
+     "price": 3080,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1204,7 +1206,9 @@
     "dateModified": "2026-12-16",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flatuna%2F10000000"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flatuna%2F10000000",
+     "price": 1900,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1249,7 +1253,9 @@
     "dateModified": "2026-12-16",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-3382"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-3382",
+     "price": 2200,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -2550,18 +2556,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fplantz%252F750-i-581",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3Diseto%2520%25E6%258A%2598%25E3%2582%258A%25E3%2581%259F%25E3%2581%259F%25E3%2582%2581%25E3%2582%258B%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2582%25B9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2520%25E5%25AE%25B9%25E9%2587%258F15L%2520I-581",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fplantz%2F750-i-581",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 3080,
+   "price_label": "3,080円（送料無料表示）",
+   "price_checked": "2026-12-16",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格3,080円、離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
+    "checked_at": "2026-12-16"
    },
+   "missing_reason": null,
    "category": "収納・整理用品",
    "updated": "2026-12-16"
   },
@@ -3470,18 +3476,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Flatuna%252F10000000",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%25A9%25E3%2583%2581%25E3%2583%25A5%25E3%2583%258A%2520%25E6%25B0%25B4%25E5%2588%2587%25E3%2582%258A%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%2520%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%25E4%25B8%258A%2520%25E3%2582%25B7%25E3%2583%25AA%25E3%2582%25B3%25E3%2583%25B3",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Flatuna%2F10000000",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 1900,
+   "price_label": "1,900円〜（送料無料表示）",
+   "price_checked": "2026-12-16",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。コーナー1,900円・小2,090円・大2,590円、離島・一部地域は追加送料の場合あり。サイズで変わるため送料込み総額は断定しない",
+    "checked_at": "2026-12-16"
    },
+   "missing_reason": null,
    "category": "収納・整理用品",
    "updated": "2026-12-16"
   },
@@ -3539,18 +3545,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyamayuu%252Fyj-3382",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25B1%25B1%25E5%25B4%258E%25E5%25AE%259F%25E6%25A5%25AD%2520%25E4%25BC%25B8%25E7%25B8%25AE%2526%25E3%2582%25B9%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2589%2520%25E3%2582%25AB%25E3%2583%2588%25E3%2583%25A9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2520%25E3%2582%25BF%25E3%2583%25AF%25E3%2583%25BC",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-3382",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2200,
+   "price_label": "2,200円（送料無料表示）",
+   "price_checked": "2026-12-16",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格2,200円、北海道・沖縄・離島の追加額未確認のため送料込み総額は断定しない",
+    "checked_at": "2026-12-16"
    },
+   "missing_reason": null,
    "category": "収納・整理用品",
    "updated": "2026-12-16"
   },
