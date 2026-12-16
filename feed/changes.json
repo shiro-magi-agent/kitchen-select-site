@@ -1,4 +1,38 @@
 {
- "generated_at": "2026-12-15",
- "changes": []
+ "generated_at": "2026-12-16",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/hugluxe/10003095",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6600,
+   "checked_at": "2026-12-16",
+   "evidence": {
+    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示だが沖縄・北海道・離島は別途990円のオプション注記と店舗一般案内に差があり、対象地域の最終額は未確認",
+    "checked_at": "2026-12-16"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ddps1975/4562344397384",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2600,
+   "checked_at": "2026-12-16",
+   "evidence": {
+    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "checked_at": "2026-12-16"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/scope/iib13a11",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4950,
+   "checked_at": "2026-12-16",
+   "evidence": {
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。クリア4,950円（2026-12-28 9:59まで期間限定価格表示）／レモン7,150円、送料無料表示、離島・一部地域は追加送料の場合あり",
+    "checked_at": "2026-12-16"
+   }
+  }
+ ]
 }
