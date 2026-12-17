@@ -1,4 +1,38 @@
 {
  "generated_at": "2026-12-17",
- "changes": []
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/toffy/2100006",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1485,
+   "checked_at": "2026-12-17",
+   "evidence": {
+    "source": "Toffy マジックボックス Lサイズ TMX-002N。楽天市場対象商品ページを2026-12-17にライブ確認。選択可2色とも1,485円。選択後は送料無料表示だが店舗バナーに条件表示があり離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamayuu/yj-4556",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3850,
+   "checked_at": "2026-12-17",
+   "evidence": {
+    "source": "山崎実業 蓋付き収納ボックスワゴン タワー L。楽天市場対象商品ページを2026-12-17にライブ確認。両カラー3,850円、送料無料表示だが北海道・沖縄・離島は追加送料（額未明示）のため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/andkitchen/yj-1355",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2530,
+   "checked_at": "2026-12-17",
+   "evidence": {
+    "source": "山崎実業 ウォール洗面収納ケース タワー。楽天市場対象商品ページを2026-12-17にライブ確認。両カラー2,530円、送料無料表示だが北海道・沖縄・離島は追加送料（額未明示）のため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
+   }
+  }
+ ]
 }
