@@ -1,38 +1,4 @@
 {
- "generated_at": "2026-12-16",
- "changes": [
-  {
-   "key": "https://item.rakuten.co.jp/plantz/750-i-581",
-   "field": "price_jpy",
-   "old": null,
-   "new": 3080,
-   "checked_at": "2026-12-16",
-   "evidence": {
-    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格3,080円、離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
-    "checked_at": "2026-12-16"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/latuna/10000000",
-   "field": "price_jpy",
-   "old": null,
-   "new": 1900,
-   "checked_at": "2026-12-16",
-   "evidence": {
-    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。コーナー1,900円・小2,090円・大2,590円、離島・一部地域は追加送料の場合あり。サイズで変わるため送料込み総額は断定しない",
-    "checked_at": "2026-12-16"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/yamayuu/yj-3382",
-   "field": "price_jpy",
-   "old": null,
-   "new": 2200,
-   "checked_at": "2026-12-16",
-   "evidence": {
-    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格2,200円、北海道・沖縄・離島の追加額未確認のため送料込み総額は断定しない",
-    "checked_at": "2026-12-16"
-   }
-  }
- ]
+ "generated_at": "2026-12-17",
+ "changes": []
 }
