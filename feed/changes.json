@@ -2,35 +2,35 @@
  "generated_at": "2026-12-17",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/toffy/2100006",
+   "key": "https://item.rakuten.co.jp/zwilling-shop/40501-153",
    "field": "price_jpy",
    "old": null,
-   "new": 1485,
+   "new": 30800,
    "checked_at": "2026-12-17",
    "evidence": {
-    "source": "Toffy マジックボックス Lサイズ TMX-002N。楽天市場対象商品ページを2026-12-17にライブ確認。選択可2色とも1,485円。選択後は送料無料表示だが店舗バナーに条件表示があり離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
+    "source": "STAUB ラ・ココット de GOHAN Lサイズ20cm。楽天市場対象商品ページを2026-12-17にライブ確認。30,800円、送料無料表示。地域条件があるため送料込み総額は断定しない",
     "checked_at": "2026-12-17"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/yamayuu/yj-4556",
+   "key": "https://item.rakuten.co.jp/bankoshop/kikka-08",
    "field": "price_jpy",
    "old": null,
-   "new": 3850,
+   "new": 5980,
    "checked_at": "2026-12-17",
    "evidence": {
-    "source": "山崎実業 蓋付き収納ボックスワゴン タワー L。楽天市場対象商品ページを2026-12-17にライブ確認。両カラー3,850円、送料無料表示だが北海道・沖縄・離島は追加送料（額未明示）のため送料込み総額は断定しない",
+    "source": "菊花 銀峯 萬古焼土鍋8号。楽天市場対象商品ページを2026-12-17にライブ確認。浅型5,980円／深型6,480円、送料無料表示、沖縄・離島550円明記。選択と地域で変わるため送料込み総額は断定しない",
     "checked_at": "2026-12-17"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/andkitchen/yj-1355",
+   "key": "https://item.rakuten.co.jp/exception5251/c-00030",
    "field": "price_jpy",
    "old": null,
-   "new": 2530,
+   "new": 4480,
    "checked_at": "2026-12-17",
    "evidence": {
-    "source": "山崎実業 ウォール洗面収納ケース タワー。楽天市場対象商品ページを2026-12-17にライブ確認。両カラー2,530円、送料無料表示だが北海道・沖縄・離島は追加送料（額未明示）のため送料込み総額は断定しない",
+    "source": "キッチンバサミ ステンレス製・分解可。楽天市場対象商品ページを2026-12-17にライブ確認。通常サイズ4,480円、送料200円。Sサイズは売り切れ表示のため価格に使わない。送料込み総額は断定しない",
     "checked_at": "2026-12-17"
    }
   }
