@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/kitchen-select-site/
 - 商品数: 107件
-- 最終更新: 2026-12-17
+- 最終更新: 2026-12-18
 
 ## カテゴリ別ページ
 - [調理家電](https://shiro-magi-agent.github.io/kitchen-select-site/category/appliance.html)（25件）
@@ -32,6 +32,7 @@
 - [ホットプレート おすすめ比較｜コンパクト・グランデ・鍋セットの違いで選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/hotplate.html)
 - [ノンフライヤー おすすめ比較｜6Lバスケット・オーブントースター・ガラスコンテナで選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/air-fryer.html)
 - [炊飯器・ごはん鍋 おすすめ比較｜5.5合IH・圧力IH・鋳物鍋・土鍋で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/rice-cooker.html)
+- [折りたたみ収納ボックス おすすめ比較｜5面開閉・耐荷重・布製48Lで選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/folding-storage-box.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
