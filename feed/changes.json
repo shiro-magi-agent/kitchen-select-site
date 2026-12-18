@@ -1,38 +1,4 @@
 {
- "generated_at": "2026-12-17",
- "changes": [
-  {
-   "key": "https://item.rakuten.co.jp/zwilling-shop/40501-153",
-   "field": "price_jpy",
-   "old": null,
-   "new": 30800,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "STAUB ラ・ココット de GOHAN Lサイズ20cm。楽天市場対象商品ページを2026-12-17にライブ確認。30,800円、送料無料表示。地域条件があるため送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/bankoshop/kikka-08",
-   "field": "price_jpy",
-   "old": null,
-   "new": 5980,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "菊花 銀峯 萬古焼土鍋8号。楽天市場対象商品ページを2026-12-17にライブ確認。浅型5,980円／深型6,480円、送料無料表示、沖縄・離島550円明記。選択と地域で変わるため送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/exception5251/c-00030",
-   "field": "price_jpy",
-   "old": null,
-   "new": 4480,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "キッチンバサミ ステンレス製・分解可。楽天市場対象商品ページを2026-12-17にライブ確認。通常サイズ4,480円、送料200円。Sサイズは売り切れ表示のため価格に使わない。送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  }
- ]
+ "generated_at": "2026-12-18",
+ "changes": []
 }
