@@ -48,3 +48,5 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
+- [サーモス ケータイマグ・保温弁当箱 おすすめ比較｜JNL-S500（500ml・約0.2kg）とDBQ-362/502（820ml/1100ml）で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/thermos-lunch.html)
+- [オーブントースター おすすめ比較｜バルミューダ ザ・トースター KTT02JP（2枚・スチーム）とクイジナート TOA-29SJ（4枚・熱風）で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/toaster.html)
