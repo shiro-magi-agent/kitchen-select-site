@@ -53,3 +53,4 @@
 - [ホットサンドメーカー おすすめ比較｜BRUNOダブルBOE044・シングルBOE043・ビタントニオVWH-600・Toffy K-HS3の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/hot-sand.html)
 - [ホームベーカリー おすすめ比較｜シロカSB-211・SB-2D271・パナソニックSD-CB1・ツインバードBM-EF38Bの4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/home-bakery.html)
 - [ミキサー おすすめ比較｜象印BM-SA10・テスコムTMX45A・パナソニックMX-XP102・レコルトRSB-4の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/mixer.html)
+- [ヨーグルトメーカー おすすめ比較｜タニカYS-02G・ビタントニオVYG-80・クビンスKGY-81ASM・アイリスオーヤマIYM-014の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/yogurt-maker.html)
