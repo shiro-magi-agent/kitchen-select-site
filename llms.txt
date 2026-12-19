@@ -55,3 +55,4 @@
 - [圧力鍋 おすすめ比較｜鍋型5L・6.2L・電気・3.5Lの4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/pressure-cooker.html)
 - [キッチン小物 おすすめ比較｜排気口カバー・スポンジホルダー・オイルスプレー・ツールセットの4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-tools.html)
 - [ハンドブレンダー おすすめ比較｜レコルトRHB-3F・BRUNO BOE140・パナソニックMX-S302・ブラウンMQ55254Mの4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/hand-blender.html)
+- [炭酸水メーカー おすすめ比較｜ソーダストリームTERRA・ドリンクメイト601・ソーダスパークルMS3・aarke Carbonator 3の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/soda-maker.html)
