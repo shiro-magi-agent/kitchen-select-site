@@ -49,3 +49,4 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
+- [フードプロセッサー おすすめ比較｜テスコムTK441・パナソニックMK-K82・山本電気YE-MM41・ツインバードKC-4638の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/food-processor.html)
