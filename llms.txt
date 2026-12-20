@@ -56,3 +56,4 @@
 - [ヨーグルトメーカー おすすめ比較｜タニカYS-02G・ビタントニオVYG-80・クビンスKGY-81ASM・アイリスオーヤマIYM-014の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/yogurt-maker.html)
 - [食器乾燥機 おすすめ比較｜山善YD-180・東芝VD-V5S・象印EY-GB50・タイガーDHG-T401の4件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/dish-dryer.html)
 - [オーブンレンジ おすすめ比較｜アイリスオーヤマMO-F1809・山善YRP-F181TVの2件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/oven-range.html)
+- [電子レンジ（単機能） おすすめ比較｜山善YRM-HF171・アイリスオーヤマIMB-T178・山善PRW-F180の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/microwave.html)
