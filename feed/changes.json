@@ -1,4 +1,49 @@
 {
- "generated_at": "2026-12-20",
- "changes": []
+ "generated_at": "2026-12-21",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/prokitchen/kd40319",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3850,
+   "checked_at": "2026-12-21",
+   "evidence": {
+    "source": "家事問屋 壁付けキッチンペーパーホルダー KD40319。家事問屋公式の2026年4月価格改定一覧（3,630円→3,850円）と、ichirandatabase掲載のプロキッチン価格3,850円（＋送料690円）が一致",
+    "checked_at": "2026-12-21"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/arco-interior/5016",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2420,
+   "checked_at": "2026-12-21",
+   "evidence": {
+    "source": "山崎実業 tower 水が流れるスポンジ＆ボトルホルダー（ホワイト）。モノタロウ（税込2,420円）・dショッピング リビングート店（2,420円）・note記事（¥2,420）の3出典が一致。メーカー希望小売価格2,420円（税込）とも一致",
+    "checked_at": "2026-12-21"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamayuu/yj-3516",
+   "field": "price_jpy",
+   "old": null,
+   "new": 11000,
+   "checked_at": "2026-12-21",
+   "evidence": {
+    "source": "山崎実業 tower ハンガーラック キャスター付き 3516。モノタロウ（税込11,000円）・dショッピング リビングート店（11,000円）など複数出典がメーカー希望小売価格11,000円（税込）で一致",
+    "checked_at": "2026-12-21"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamayuu/yj-4763",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6930,
+   "checked_at": "2026-12-21",
+   "evidence": {
+    "source": "山崎実業 tower ニューズラック 4763。モノタロウ（税込6,930円）・dショッピング（6,930円）の複数出典がメーカー希望小売価格6,930円（税込）で一致",
+    "checked_at": "2026-12-21"
+   }
+  }
+ ]
 }
