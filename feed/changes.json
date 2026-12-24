@@ -1,4 +1,27 @@
 {
- "generated_at": "2026-12-23",
- "changes": []
+ "generated_at": "2026-12-24",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/gossipstar/bm1279",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1990,
+   "checked_at": "2026-12-24",
+   "evidence": {
+    "source": "Inbloom 折りたたみバケツ bm1279 15L。価格1,990円（税込）を価格まとめ記事（2026-11-28、楽天市場表示）とYahoo!ショッピング洗い桶ランキング表示の2出典で一致確認（2026-12-24検索経由）。両出典とも送料無料表示だが、店舗共通案内に条件付き送料の記載もあるため送料込み総額は断定しない。クーポン適用後1,791円は採用しない",
+    "checked_at": "2026-12-24"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/tamatoshi/200-0012",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2057,
+   "checked_at": "2026-12-24",
+   "evidence": {
+    "source": "TAMATOSHI 折りたたみコンテナ 200-0012（6サイズ・5面開閉）。開始価格2,057円〜をnote記事とichirandatabase収納ボックス一覧の2出典で一致確認（2026-12-24検索経由）。サイズで価格が変わるため単一価格ではない。送料無料の出典表示があるが送料込み総額は断定しない",
+    "checked_at": "2026-12-24"
+   }
+  }
+ ]
 }
