@@ -102,3 +102,4 @@
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
 - [調理用バット・角バット おすすめ比較｜ヨシカワ浅型21枚取り・下村企販アミ付き3個セット・本間製作所10枚取の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/bat.html)
 - [バターケース おすすめ比較｜スケーター ステンレスカッター式・マーナ K776・曙産業 カットできちゃうの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/butter-case.html)
+- [オイルポット・油こし器 おすすめ比較｜下村企販 カートリッジ式1.2L・小さなオイルポット For油 600ml・リビングート 1.1Lの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/oil-pot.html)
