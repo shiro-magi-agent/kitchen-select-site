@@ -129,3 +129,4 @@
 - [キッチンペーパー おすすめ比較｜スコッティ洗って使える70カット×4・エリエール超吸収70カット×4・ネピア激吸収100カット×4の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-paper.html)
 - [フリーザーバッグ おすすめ比較｜ジップロックL30枚・クレハ キチントさんマチ付M16枚・ジップロックS50枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/freezer-bag.html)
 - [アルミホイル おすすめ比較｜マツキヨ25cm×15m・キャプテンスタッグ厚手8m・アルファミック30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/aluminum-foil.html)
+- [食品用ラップ おすすめ比較｜サランラップ22cm×50m・オカモトラップ30cm×100m×10本・無添加ポリラップ30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/cling-wrap.html)
