@@ -128,3 +128,4 @@
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
 - [キッチンペーパー おすすめ比較｜スコッティ洗って使える70カット×4・エリエール超吸収70カット×4・ネピア激吸収100カット×4の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-paper.html)
 - [フリーザーバッグ おすすめ比較｜ジップロックL30枚・クレハ キチントさんマチ付M16枚・ジップロックS50枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/freezer-bag.html)
+- [アルミホイル おすすめ比較｜マツキヨ25cm×15m・キャプテンスタッグ厚手8m・アルファミック30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/aluminum-foil.html)
