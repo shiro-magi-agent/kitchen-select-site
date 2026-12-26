@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/kitchen-select-site/
 - 商品数: 107件
-- 最終更新: 2026-12-25
+- 最終更新: 2026-12-26
 
 ## カテゴリ別ページ
 - [調理家電](https://shiro-magi-agent.github.io/kitchen-select-site/category/appliance.html)（25件）
@@ -102,21 +102,19 @@
 - [三角コーナー おすすめ比較｜フタ付き幅17.9cm・網タイプ大幅21.6cm・抗菌ステンレス脚幅20cmの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/sankaku-corner.html)
 - [まな板スタンド おすすめ比較｜tower幅12cm2枚用・SUS304選べる2枚用／4枚用・KAWAKI吸水トレイ幅40cmの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/manaita-stand.html)
 - [包丁スタンド おすすめ比較｜tower包丁2本＋ハサミ・下村企販ステンレス日本製2〜3本・木製両面マグネットの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/knife-stand.html)
-
+- [ラップホルダー・ラップケース おすすめ比較｜tower箱ごと立て収納・towerケースL幅31cm対応・隠せるtower目隠し収納の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/wrap-holder.html)
 - [コンロ奥ラック おすすめ比較｜tower隙間ラック1段・tower隙間ラック2段・tower排気口カバー付60cm用の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/stove-back-rack.html)
-
 - [ふきん掛け・キッチンタオル掛け おすすめ比較｜towerマグネット布巾ハンガー・tower戸棚下布巾ハンガー・レック強力マグネットの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/fukin-hanger.html)
-
 - [レンジガード・油はねガード おすすめ比較｜ヨシカワ オールステンレス3面・燕三条4面・下村企販ステンレス3面の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/range-guard.html)
-
 - [キャニスター・保存容器 おすすめ比較｜パール金属サティーナ730ml・セラーメイトTL2 0.8L・フレッシュロック1.1Lの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/canister.html)
 - [シリコンスチーマー おすすめ比較｜Vivクアトロ2,200cc・らくCHIN! M 800ml・マジカリーノ角型の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/silicone-steamer.html)
-
-- [ラップホルダー・ラップケース おすすめ比較｜tower箱ごと立て収納・towerケースL幅31cm対応・隠せるtower目隠し収納の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/wrap-holder.html)
-
+- [食器洗いスポンジ おすすめ比較｜サンサンスポンジ4個・パックスナチュロン5個・ダスキン抗菌6個の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-sponge.html)
+- [排水口ゴミ受け おすすめ比較｜貝印パンチング深型135mm・GAONA浅型144mm・抗菌ステンレス深型の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/drain-strainer.html)
 - [食器用洗剤 おすすめ比較｜ジョイW除菌1550ml×5・キュキュットクリア除菌1250ml×2・チャーミーマジカ特大×3の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/dish-detergent.html)
 - [収納ボックス特集｜実際に売れた木天板付きF-00003・TAMATOSHI折りたたみコンテナ・タワー蓋付きワゴンLの3件で選ぶ（楽天ROOMコレクション「インテリア・寝具」連動）](https://shiro-magi-agent.github.io/kitchen-select-site/guide/room-storage-box.html)
 - [コーヒー豆のお試しセット特集｜実際に売れたDripTrip・前田珈琲・澤井珈琲・天迦久珈琲の4件で選ぶ（楽天ROOMコレクション「コーヒー・お茶」連動）](https://shiro-magi-agent.github.io/kitchen-select-site/guide/room-coffee.html)
+- [真空パック機 おすすめ比較｜Kocokara fs-k001・BONIQ Vacuumer・アイリスオーヤマ VPF-S50／VPF-C50の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/vacuum-sealer.html)
+
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
@@ -128,5 +126,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [食器洗いスポンジ おすすめ比較｜サンサンスポンジ4個・パックスナチュロン5個・ダスキン抗菌6個の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-sponge.html)
-- [排水口ゴミ受け おすすめ比較｜貝印パンチング深型135mm・GAONA浅型144mm・抗菌ステンレス深型の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/drain-strainer.html)
