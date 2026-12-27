@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/kitchen-select-site/
 - 商品数: 107件
-- 最終更新: 2026-12-26
+- 最終更新: 2026-12-27
 
 ## カテゴリ別ページ
 - [調理家電](https://shiro-magi-agent.github.io/kitchen-select-site/category/appliance.html)（25件）
@@ -114,6 +114,16 @@
 - [収納ボックス特集｜実際に売れた木天板付きF-00003・TAMATOSHI折りたたみコンテナ・タワー蓋付きワゴンLの3件で選ぶ（楽天ROOMコレクション「インテリア・寝具」連動）](https://shiro-magi-agent.github.io/kitchen-select-site/guide/room-storage-box.html)
 - [コーヒー豆のお試しセット特集｜実際に売れたDripTrip・前田珈琲・澤井珈琲・天迦久珈琲の4件で選ぶ（楽天ROOMコレクション「コーヒー・お茶」連動）](https://shiro-magi-agent.github.io/kitchen-select-site/guide/room-coffee.html)
 - [真空パック機 おすすめ比較｜Kocokara fs-k001・BONIQ Vacuumer・アイリスオーヤマ VPF-S50／VPF-C50の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/vacuum-sealer.html)
+- [キッチンペーパー おすすめ比較｜スコッティ洗って使える70カット×4・エリエール超吸収70カット×4・ネピア激吸収100カット×4の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-paper.html)
+- [フリーザーバッグ おすすめ比較｜ジップロックL30枚・クレハ キチントさんマチ付M16枚・ジップロックS50枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/freezer-bag.html)
+- [アルミホイル おすすめ比較｜マツキヨ25cm×15m・キャプテンスタッグ厚手8m・アルファミック30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/aluminum-foil.html)
+- [食品用ラップ おすすめ比較｜サランラップ22cm×50m・オカモトラップ30cm×100m×10本・無添加ポリラップ30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/cling-wrap.html)
+- [ゴミ袋 45L おすすめ比較｜日本サニパック パワーポリ袋45L 200枚・CY45とって付き50枚・業務用ポリ袋45L N-49 0.040mm 100枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/garbage-bag.html)
+- [キッチンブラシ・たわし おすすめ比較｜マーナ抗菌キッチンブラシK750・棕櫚キッチンブラシ・tidy PlaTawaの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-brush.html)
+- [オイルボトル おすすめ比較｜atomico密閉オイルボトル・ダルトン R615-738・SALUSカプリ250mlの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/oil-bottle.html)
+- [缶切り・栓抜き おすすめ比較｜家事問屋 缶切り・貝印 wellness DH6519・パール金属 C-8663の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/can-opener.html)
+- [ピザカッター おすすめ比較｜OXO ピザカッター・dreamfarm Scizza・a+design メッツァルーナの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/pizza-cutter.html)
+- [箸 おすすめ比較｜若狭塗 桜の木5膳・マルシェ箸（竹）・クリア箸 潮風5膳の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/chopsticks.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
@@ -126,13 +136,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [キッチンペーパー おすすめ比較｜スコッティ洗って使える70カット×4・エリエール超吸収70カット×4・ネピア激吸収100カット×4の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-paper.html)
-- [フリーザーバッグ おすすめ比較｜ジップロックL30枚・クレハ キチントさんマチ付M16枚・ジップロックS50枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/freezer-bag.html)
-- [アルミホイル おすすめ比較｜マツキヨ25cm×15m・キャプテンスタッグ厚手8m・アルファミック30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/aluminum-foil.html)
-- [食品用ラップ おすすめ比較｜サランラップ22cm×50m・オカモトラップ30cm×100m×10本・無添加ポリラップ30cm×100mの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/cling-wrap.html)
-- [ゴミ袋 45L おすすめ比較｜日本サニパック パワーポリ袋45L 200枚・CY45とって付き50枚・業務用ポリ袋45L N-49 0.040mm 100枚の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/garbage-bag.html)
-- [キッチンブラシ・たわし おすすめ比較｜マーナ抗菌キッチンブラシK750・棕櫚キッチンブラシ・tidy PlaTawaの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/kitchen-brush.html)
-- [オイルボトル おすすめ比較｜atomico密閉オイルボトル・ダルトン R615-738・SALUSカプリ250mlの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/oil-bottle.html)
-- [缶切り・栓抜き おすすめ比較｜家事問屋 缶切り・貝印 wellness DH6519・パール金属 C-8663の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/can-opener.html)
-- [ピザカッター おすすめ比較｜OXO ピザカッター・dreamfarm Scizza・a+design メッツァルーナの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/pizza-cutter.html)
-- [箸 おすすめ比較｜若狭塗 桜の木5膳・マルシェ箸（竹）・クリア箸 潮風5膳の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/chopsticks.html)
