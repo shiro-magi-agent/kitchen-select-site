@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/kitchen-select-site/
 - 商品数: 107件
-- 最終更新: 2026-12-27
+- 最終更新: 2026-12-28
 
 ## カテゴリ別ページ
 - [調理家電](https://shiro-magi-agent.github.io/kitchen-select-site/category/appliance.html)（25件）
@@ -127,6 +127,10 @@
 - [おろし器 おすすめ比較｜プロおろし SPEEDY V3・京セラ セラミック CD-18・コイズミ 電動 KDO-1010の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/grater.html)
 - [ポテトマッシャー おすすめ比較｜貝印 マッシャーミニ DE5821・ステンレス製マッシャー（金城）・EAトCO Tsubusの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/masher.html)
 - [スロージューサー おすすめ比較｜アイリスオーヤマ ISJ-56-W・パナソニック MJ-L600-H・ヒューロム H310Aの3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/slow-juicer.html)
+- [味噌マドラー おすすめ比較｜leye 計量みそマドラー LS1500・ののじ マルチワイヤースプーン WSV-M01BK・ナガオ 味噌とりマドラー 1人用の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/miso-muddler.html)
+- [製氷機 おすすめ比較｜HIRO HK-IC150・simplus SP-CED01・ソリス SK8510の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/ice-maker.html)
+- [電動コーヒーミル おすすめ比較｜メリタ ECG65-1B・ラッセルホブス 7660JP・カリタ C-90の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/coffee-mill.html)
+- [たこ焼き器 おすすめ比較｜アイリスオーヤマ PTY-24-R・山善 YOG-K240・BRUNO BOE021の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/takoyaki-maker.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
@@ -139,6 +143,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [味噌マドラー おすすめ比較｜leye 計量みそマドラー LS1500・ののじ マルチワイヤースプーン WSV-M01BK・ナガオ 味噌とりマドラー 1人用の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/miso-muddler.html)
-- [製氷機 おすすめ比較｜HIRO HK-IC150・simplus SP-CED01・ソリス SK8510の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/ice-maker.html)
-- [電動コーヒーミル おすすめ比較｜メリタ ECG65-1B・ラッセルホブス 7660JP・カリタ C-90の3件で選ぶ](https://shiro-magi-agent.github.io/kitchen-select-site/guide/coffee-mill.html)
