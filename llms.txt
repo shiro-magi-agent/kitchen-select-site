@@ -136,6 +136,7 @@
 
 - [5,000円以下のキッチン用品｜Toffyマジックボックス1,485円・折りたたみバケツ1,990円・燕三条三徳包丁2,980円・ティファールフライパン3,230円【2026-12-08〜29価格確認分】](https://shiro-magi-agent.github.io/kitchen-select-site/price/under5000.html)
 - [10,000円以下のキッチン用品（5,000円超）｜タイガーわく子5,490円〜・土鍋8号5,980円〜・BRUNOケトル9,900円【価格確認済み10件】](https://shiro-magi-agent.github.io/kitchen-select-site/price/under10000.html)
+- [10,000円超のキッチン用品｜BRUNOホットプレート12,100円・レコルト自動調理ポット19,800円・STAUB GOHAN L30,800円【価格確認済み5件】](https://shiro-magi-agent.github.io/kitchen-select-site/price/over10000.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
