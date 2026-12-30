@@ -1,38 +1,4 @@
 {
- "generated_at": "2026-12-29",
- "changes": [
-  {
-   "key": "https://item.rakuten.co.jp/roomcoco/rc-lbwc02",
-   "field": "price_jpy",
-   "old": null,
-   "new": 3880,
-   "checked_at": "2026-12-29",
-   "evidence": {
-    "source": "Room Coco 収納ボックス 折りたたみ キャスター付き 48L（rc-lbwc02）。楽天市場表示3,880円（税込）を LOCARI 収納アイテム特集（セール価格表記）と shimau 比較記事（2026-12-16時点の楽天参考価格3,880円）の2出典で一致確認（2026-12-29検索経由）。送料は未確認のため送料込み総額は断定しない",
-    "checked_at": "2026-12-29"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/doshisha-marche/eifp26nv",
-   "field": "price_jpy",
-   "old": 3000,
-   "new": 4180,
-   "checked_at": "2026-12-29",
-   "evidence": {
-    "source": "2026-12-29に楽天市場の検索一覧でドウシシャマルシェの同商品（evercook IH ネイビー）の掲載価格4,180円〜・送料無料を確認し、商品ページで仕様（26cm EIFP26NV 約672g、500日保証は内面ふっ素のはがれが対象、IH・ガス対応、PFOA/PFOS不使用）を確認。開始価格のため26cm単品価格とは限らない。主価格の税込表記は未確認",
-    "checked_at": "2026-12-29"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/kai/000dw5629",
-   "field": "price_jpy",
-   "old": 2052,
-   "new": 1950,
-   "checked_at": "2026-12-29",
-   "evidence": {
-    "source": "2026-12-29に楽天市場の検索一覧で貝印公式オンラインストアの同商品（20/26/28/30/32cm・IH/ガス対応）の掲載価格1,950円〜・送料無料を確認し、商品ページで仕様（内面ふっ素樹脂塗膜加工、本体アルミニウム合金・貼り底ステンレス底厚2.6mm、PFOA/PFOSフリー、食洗機不可）を確認。開始価格のため26cm単品価格とは限らない。主価格の税込表記は未確認",
-    "checked_at": "2026-12-29"
-   }
-  }
- ]
+ "generated_at": "2026-12-30",
+ "changes": []
 }
